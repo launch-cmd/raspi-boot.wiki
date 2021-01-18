@@ -47,7 +47,7 @@ ssh pi@ip_address
 ```
 The password is `raspberry`.
 
-Now that the ssh connection with the Pi is established, there are two options, continue following this guide, or [download the script](https://github.com/launch-cmd/raspi-boot-server/wiki#download-the-script).
+Now that the ssh connection with the Pi is established, there are two options, continue following this guide, or [download the script](https://github.com/launch-cmd/raspi-boot/releases/tag/1.0).
 
 ## Manual Configuration
 Running the script might be easier, but configuring the server manually is much more fun!
