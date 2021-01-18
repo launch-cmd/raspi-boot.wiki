@@ -47,7 +47,7 @@ ssh pi@ip_address
 ```
 The password is `raspberry`.
 
-Now that the ssh connection with the Pi is established, there are two options, continue following this guide, or [download the script](https://github.com/launch-cmd/raspi-boot/releases/tag/1.0).
+Now that the ssh connection with the Pi is established, there are two options, continue following this guide, or [download the script](https://github.com/launch-cmd/raspi-boot/wiki#download-the-script).
 
 ## Manual Configuration
 Running the script might be easier, but configuring the server manually is much more fun!
@@ -188,7 +188,7 @@ With all those steps done, the only thing left is to configure WiFi on the serve
 When WiFi is configured, shutdown the Pi. Continue reading the guide at [Testing](https://github.com/launch-cmd/raspi-boot-server/wiki#testing)
 
 ## Download the script
-You can download the script [here](https://www.github.com/launch-cmd/raspi-boot-server). Copy this script to the Pi using `scp` or `git clone` and make sure it can be executed.
+You can download the script [here](https://github.com/launch-cmd/raspi-boot/releases/tag/1.0). Copy this script to the Pi using `scp` or `git clone` and make sure it can be executed.
 ```
 sudo chmod +x boot_script
 ```
