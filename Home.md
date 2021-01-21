@@ -188,7 +188,13 @@ With all those steps done, the only thing left is to configure WiFi on the serve
 When WiFi is configured, shutdown the Pi. Continue reading the guide at [Testing](https://github.com/launch-cmd/raspi-boot-server/wiki#testing)
 
 ## Download the script
-You can download the script [here](https://github.com/launch-cmd/raspi-boot/releases/tag/1.0). Copy this script to the Pi using `scp` or `git clone` and make sure it can be executed.
+You can download the script [here](https://github.com/launch-cmd/raspi-boot/releases/tag/1.0). 
+Copy this script to the Pi using `scp` or `git clone`An alternative way to download this script from the Pi: 
+```
+curl -O -J -L https://github.com/launch-cmd/raspi-boot/releases/download/1.0/boot_script
+```
+
+make sure it can be executed.
 ```
 sudo chmod +x boot_script
 ```
