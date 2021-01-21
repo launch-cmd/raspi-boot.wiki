@@ -1,3 +1,9 @@
+## Downloading the script
+Download the script using curl
+```
+curl -O -J -L https://github.com/launch-cmd/raspi-boot/releases/download/1.0/router_script
+```
+
 ## Executing the script
 The router_script has multiple arguments. Those arguments are specified below.
 
